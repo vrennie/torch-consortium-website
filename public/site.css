@@ -41,12 +41,12 @@
 .people-group + .people-group{margin-top:64px}
 .people-group h2{font-size:clamp(1.55rem,2.6vw,2.25rem);margin:0 0 28px;padding-bottom:13px;border-bottom:2px solid var(--brand)}
 .people-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.person-card{display:flex;flex-direction:column;text-decoration:none;overflow:hidden;border:2px solid #191919;border-radius:18px;background:white;color:var(--brand);transition:transform .18s,box-shadow .18s;min-width:0}
-.person-card:hover,.person-card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px #00000016;color:var(--brand)}
+.person-card{display:flex;flex-direction:column;text-decoration:none;overflow:hidden;border:0;border-radius:12px;background:#fff;color:var(--brand);box-shadow:0 4px 18px rgba(25,20,24,.09),0 1px 4px rgba(25,20,24,.04);transition:transform .22s ease,box-shadow .22s ease;min-width:0}
+.person-card:hover,.person-card:focus-visible{transform:translateY(-5px);box-shadow:0 12px 28px rgba(25,20,24,.15),0 3px 8px rgba(25,20,24,.06);color:var(--brand)}
+.person-card:focus-visible{outline:2px solid var(--brand);outline-offset:4px}
 .person-photo{aspect-ratio:1/1;overflow:hidden;background:#f2f2f2;display:flex;align-items:center;justify-content:center}
 .person-photo img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
-.person-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--brand);background:#f2f2f2;font:800 clamp(2rem,4vw,4rem) Manrope,sans-serif}
-.person-name{min-height:70px;border-top:2px solid #191919;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 14px;font:800 clamp(.95rem,1.5vw,1.25rem)/1.35 Manrope,sans-serif;letter-spacing:-.02em}
+.person-name{min-height:70px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 14px;font:650 clamp(.95rem,1.5vw,1.25rem)/1.35 Manrope,sans-serif;letter-spacing:-.015em}
 @media(max-width:1000px){.people-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){.people-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.people-group+.people-group{margin-top:48px}.person-name{min-height:70px;padding:10px;font-size:.95rem}}
 @media(max-width:390px){.people-grid{grid-template-columns:1fr 1fr;gap:10px}.person-card{border-radius:12px}.person-name{font-size:.84rem}}
@@ -282,3 +282,5 @@ body:has(#current-projects:target) #past-projects{display:none}
 
 /* Anneke: the supplied portrait crop fills the card. */
 .person-card[href$="/anneke-hesseling/"] .person-photo img{object-fit:cover;object-position:center center}
+
+@media(prefers-reduced-motion:reduce){.person-card{transition:none}.person-card:hover,.person-card:focus-visible{transform:none}}

@@ -4,7 +4,7 @@ section: "People"
 draft: false
 ---
 
-![](/assets/media/da6f26a3-image-asset.jpeg)
+![Anneke Hesseling](/assets/media/anneke-hesseling-cropped.webp)
 
 # Anneke Hesseling
 

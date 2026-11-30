@@ -40,6 +40,11 @@ jobs:
       - name: Check generated website
         run: |
           test -s dist/index.html
+          test -s dist/assets/media/7de3fb3c-Portrait_Placeholder.png
+          grep -q '7de3fb3c-Portrait_Placeholder.png' dist/people/index.html
+          if grep -q 'class="person-fallback"' dist/people/index.html; then echo 'Initials fallback still present'; exit 1; fi
+          grep -Fq '.person-card{display:flex;flex-direction:column;text-decoration:none;overflow:hidden;border:0;border-radius:12px' dist/assets/site.css
+          grep -q 'people-floating-20261130' dist/people/index.html
           test -s dist/assets/media/anneke-hesseling-cropped.webp
           grep -q 'anneke-hesseling-cropped.webp' dist/people/index.html
           grep -q 'anneke-hesseling-cropped.webp' dist/anneke-hesseling/index.html

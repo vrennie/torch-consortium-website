@@ -40,6 +40,10 @@ jobs:
       - name: Check generated website
         run: |
           test -s dist/index.html
+          test -s dist/wilma-quispe-rojas/index.html
+          test -s dist/carla-mariner-llicer/index.html
+          grep -q 'Wilma Quispe Rojas' dist/people/index.html
+          grep -q 'Carla Mariner Llicer' dist/people/index.html
           test -s dist/news/index.html
           grep -q 'meta http-equiv="refresh"' dist/news/index.html
           grep -q 'TORCH Consortium homepage' dist/news/index.html

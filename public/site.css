@@ -279,3 +279,6 @@ body:has(#current-projects:target) #past-projects{display:none}
   .genpath-goal-number{width:42px;height:42px}
   .prose .genpath-goal-card h3{font-size:1.1rem;margin-bottom:8px}
 }
+
+/* Keep Anneke's original portrait fully visible in the directory. */
+.person-card[href$="/anneke-hesseling/"] .person-photo img{object-fit:contain;object-position:center center;background:#f2f2f2}
